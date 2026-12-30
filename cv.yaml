@@ -1,0 +1,491 @@
+# ─────────────────────────────────────────────────────────────
+#  Mohsen Askar — CV content
+#  Edit this file to update the website. Nothing else needs to change.
+#
+#  Tips
+#   • Indentation matters: use 2 spaces, never tabs.
+#   • Put text containing a colon ( : ) inside "double quotes".
+#   • Lists start with "- ". Copy an existing entry and change it.
+#   • Order inside a list = order on the page.
+# ─────────────────────────────────────────────────────────────
+
+profile:
+  name: Mohsen Askar
+  suffix: PhD
+  tagline: >-
+    From the pharmacy counter in Egypt to national drug statistics in Norway —
+    a pharmacist who turns health-registry data into models, tools and
+    public-health evidence.
+  now:
+    role: Researcher, NIPH
+    detail: Department of Chronic Diseases
+  # Put your photo in the "assets" folder with this exact name.
+  # Until the file exists, a placeholder is shown.
+  photo: assets/photo.jpg
+  email: Mohsen.Askar@fhi.no
+  links:
+    - label: Google Scholar
+      url: https://scholar.google.com/citations?user=CYDbRpEAAAAJ&hl=en&oi=ao
+    - label: GitHub
+      url: https://github.com/mohsenaskar
+    - label: LinkedIn
+      url: https://www.linkedin.com/in/mohsen-askar-765682a0/
+    - label: ORCID
+      url: https://orcid.org/0000-0002-9257-5164
+    - label: ResearchGate
+      url: https://www.researchgate.net/profile/Mohsen-Askar
+    - label: Website
+      url: https://www.mohsenaskar.com
+  languages: Arabic (native) · English (IELTS 7) · Norwegian (B2)
+  about: >-
+    My profile combines pharmacy, epidemiology, data analysis, machine learning
+    and the development of analytical tools. I have experience with analyses of
+    medication use, multimorbidity, polypharmacy, healthcare coding systems and
+    registry data, and I have developed several packages and web applications.
+    I am motivated by work where methodological competence is translated into
+    knowledge that supports health administration and public-health decision-making.
+  competencies:
+    - Pharmacoepidemiology and registry-based health research
+    - Analysis of linked health registries and population-based studies
+    - Machine learning, network analysis, causal inference and health coding systems
+    - Medication use, polypharmacy, multimorbidity, modularity detection and dimensionality reduction
+    - Developing methods in data analysis and health research
+    - Data analysis in Stata, Python, R and SQL
+    - Scientific publications, reports, protocols, analysis plans and documented workflows
+    - Reporting to health authorities through the position at NIPH
+    - Supervision, teaching and interdisciplinary collaboration, nationally and internationally
+    - Tools, packages, web applications and reproducible, automated workflows
+
+# ── Journey ──────────────────────────────────────────────────
+# type: education | work | research
+# end: a year, or "present". Leave end out for a one-off event.
+# short: optional shorter label shown under the icon (title is used otherwise).
+regions:
+  - label: Egypt
+    from: 2002
+  - label: Norway
+    from: 2015
+
+journey:
+  - type: education
+    start: 2002
+    end: 2007
+    title: BSc, Pharmaceutical Sciences
+    short: BSc, Pharm. Sciences
+    org: Mansoura University, Egypt
+    text: Foundation in pharmacy and pharmaceutical sciences.
+  - type: work
+    start: 2007
+    end: 2010
+    title: Pharmacist
+    org: Egypt
+    text: Community pharmacy practice.
+  - type: work
+    start: 2010
+    end: 2012
+    title: Pharmacy manager
+    org: Egypt
+    text: Managing pharmacy operations and staff.
+  - type: work
+    start: 2012
+    end: 2014
+    title: Regional pharmacies manager
+    short: Regional manager
+    org: Egypt
+    text: Responsible for a region of pharmacies.
+  - type: work
+    start: 2015
+    end: 2019
+    title: Reseptarfarmasøyt
+    org: Norway
+    text: Pharmacist practice in Norway.
+  - type: education
+    start: 2017
+    end: 2019
+    title: Master in Pharmacy
+    org: UiT The Arctic University of Norway
+    text: "Thesis: network analysis of drug–drug relations and co-medication among Norwegian elderly."
+  - type: work
+    start: 2019
+    end: 2020
+    title: Provisorfarmasøyt
+    org: Norway
+    text: Pharmacist practice at master level.
+  - type: education
+    start: 2021
+    end: 2025
+    title: PhD, Pharmacoepidemiology & Machine Learning
+    short: PhD
+    org: UiT The Arctic University of Norway
+    text: Predicting hospitalisations of older Norwegians with machine learning on linked national registries (LMR, NPR, KPR), plus work with the Danish registries. Developed the network-modularity method for representing healthcare coding systems in ML models.
+  - type: research
+    start: 2021.5
+    title: First journal article
+    org: Research in Social and Administrative Pharmacy
+    text: An introduction to network analysis for studies of medication use.
+  - type: research
+    start: 2023.7
+    title: Cambridge AI in Medicine · Copenhagen Drug Safety Group
+    short: Cambridge · Copenhagen
+    org: University of Cambridge · University of Copenhagen
+    text: Summer school in AI and machine learning for healthcare, and a research stay working with the Danish registries.
+  - type: work
+    start: 2024.2
+    end: 2024.5
+    title: Data Analyst
+    org: NordicRWE
+    text: Main data analyst on a project developing a new method for predicting disease incidence.
+  - type: work
+    start: 2025
+    end: 2025.7
+    title: Lecturer
+    org: UiT The Arctic University of Norway
+    text: Teaching and mentoring in the pharmacy programme.
+  - type: work
+    start: 2025.7          # September 2025
+    end: 2026.6            # August 2026
+    title: Senior Adviser
+    org: Norwegian Institute of Public Health — Department of Drug Statistics
+    text: "Drug statistics and ATC/DDD and ATCvet classification at the WHO Collaborating Centre for Drug Statistics Methodology: assigning new ATC codes, answering scientific queries, modernisation projects (ATC/DDD, Grossist), public consultations, the Public Health Report, analysis for Team RettLMB, and internal tools for data quality and automation."
+  - type: work
+    start: 2026.7          # September 2026
+    end: present
+    title: Researcher
+    org: Norwegian Institute of Public Health — Department of Chronic Diseases
+  - type: work
+    start: 2026            # month not in the CV
+    end: present
+    title: Researcher
+    short: Researcher, UiT
+    org: UiT The Arctic University of Norway
+  - type: research
+    start: 2026.3
+    title: "Public Health Report: polypharmacy"
+    short: Public Health Report
+    org: Norwegian Institute of Public Health
+    text: Analysis and writing for the national report chapter on concurrent use of multiple medicines.
+
+# ── Research ─────────────────────────────────────────────────
+# type: article | chapter | report | thesis | dataset | protocol | abstract | manuscript
+# Give either doi (just the number) or url.
+research:
+  - type: manuscript
+    title: "Machine learning-based prediction of non-elective hospitalizations in older Norwegian patients: a multi-register study using ensemble methods"
+    venue: Manuscript
+  - year: 2026
+    type: chapter
+    title: "Modularity encoding: a network-based approach for representing healthcare coding systems in machine learning models"
+    venue: Contemporary Research Methods in Pharmacy and Health Services, Vol. 2 (Elsevier)
+    doi: 10.1016/B978-0-443-44607-8.00033-9
+  - year: 2026
+    type: report
+    title: "Folkehelserapporten 2026: Samtidig bruk av flere legemidler (polyfarmasi)"
+    venue: Norwegian Institute of Public Health
+    url: https://www.fhi.no/he/fr/folkehelserapporten/samfunn/legemiddelbruk/#samtidig-bruk-av-flere-legemidler-polyfarmasi
+  - year: 2025
+    type: article
+    title: Exploring multimorbidity patterns in older hospitalized Norwegian patients using network analysis modularity
+    venue: International Journal of Medical Informatics
+    doi: 10.1016/j.ijmedinf.2025.105954
+  - year: 2025
+    type: thesis
+    title: Predicting Norwegian elderly hospitalizations using machine learning
+    venue: PhD thesis, UiT The Arctic University of Norway
+    url: https://hdl.handle.net/10037/37007
+  - year: 2024
+    type: article
+    title: "Low-dose aspirin and risk of anemia in older adults: insights from a target trial and cohort study from the Danish registries"
+    venue: European Heart Journal – Quality of Care and Clinical Outcomes
+    doi: 10.1093/ehjqcco/qcae089
+  - year: 2024
+    type: article
+    title: "Using machine learning methods to predict all-cause somatic hospitalizations in adults: a systematic review"
+    venue: PLOS ONE
+    doi: 10.1371/journal.pone.0309175
+  - year: 2024
+    type: article
+    title: Short-term learning effect of ChatGPT on pharmacy students’ learning
+    venue: Exploratory Research in Clinical and Social Pharmacy
+    doi: 10.1016/j.rcsop.2024.100478
+  - year: 2024
+    type: article
+    title: Using network analysis modularity to group health code systems and decrease dimensionality in machine learning models
+    venue: Exploratory Research in Clinical and Social Pharmacy
+    doi: 10.1016/j.rcsop.2024.100463
+  - year: 2024
+    type: dataset
+    title: "Replication data for: Exploring multimorbidity patterns in older hospitalized Norwegian patients using network analysis modularity"
+    venue: UiT Open Research Data
+    doi: 10.18710/XGZKU5
+  - year: 2023
+    type: article
+    title: Interoperable synthetic health data with SyntHIR to enable the development of CDSS tools
+    venue: arXiv preprint
+    doi: 10.48550/arXiv.2308.02613
+  - year: 2023
+    type: report
+    title: Utvikling av reisetid til nærmeste apotek mellom 2002 og 2022
+    venue: "NOU 2023: 2 Fremtidens apotek, appendix 1 — Ministry of Health and Care Services"
+    url: https://www.regjeringen.no/no/dokumenter/nou-2023-2/id2960868/
+  - year: 2022
+    type: chapter
+    title: Using network analysis in pharmacy and health services research
+    venue: Contemporary Research Methods in Pharmacy and Health Services (Elsevier / Academic Press)
+  - year: 2021
+    type: article
+    title: An introduction to network analysis for studies of medication use
+    venue: Research in Social and Administrative Pharmacy
+    doi: 10.1016/j.sapharm.2021.06.021
+  - year: 2021
+    type: dataset
+    title: "Replication data for: An introduction to network analysis for studies of medication use (edge lists)"
+    venue: UiT Open Research Data
+    doi: 10.18710/1OUTYI
+  - year: 2021
+    type: protocol
+    title: "Using machine learning for predicting the risk for hospital admissions: a systematic review"
+    venue: PROSPERO study protocol, reg. no. CRD42021276721
+  - year: 2021
+    type: protocol
+    title: "Predicting somatic hospital admission in the Norwegian adult population: a population-based study"
+    venue: PhD project protocol
+  - year: 2020
+    type: abstract
+    title: Network analysis of interacting medication use in elderly persons in Norway
+    venue: Pharmacoepidemiology and Drug Safety, vol. 29, p. 295
+  - year: 2019
+    type: thesis
+    title: "Network analysis: an approach to the study of drug–drug relations"
+    venue: Master thesis, UiT The Arctic University of Norway
+    url: https://munin.uit.no/handle/10037/21405
+
+# ── Conferences ──────────────────────────────────────────────
+# kind: poster | talk | participation (optional). year and title optional.
+conferences:
+  - year: 2026
+    event: International Conference on Pharmacoepidemiology (ISPE)
+    kind: participation
+  - year: 2024
+    event: Nordic PharmacoEpidemiological Network (NorPEN)
+    kind: participation
+  - year: 2024
+    event: European Association of Faculties of Pharmacy (EAFP) annual conference, Bergen
+    title: "The potential of ChatGPT as a learning tool: a randomized controlled trial of pharmacy students in Tromsø"
+  - year: 2023
+    event: Nordic PharmacoEpidemiological Network (NorPEN)
+    title: "Low-dose aspirin and risk of anemia in older individuals: a cohort study from the Danish registries"
+  - year: 2022
+    event: International Conference on Pharmacoepidemiology (ICPE)
+    kind: talk
+    title: Using network analysis modularity to represent health code systems in machine learning models
+  - year: 2022
+    event: International Social Pharmacy Workshop (ISPW)
+    kind: talk
+    title: "Using machine learning methods to predict all-cause somatic hospital admissions and readmissions in adults: a systematic review"
+  - year: 2022
+    event: Nordic PharmacoEpidemiological Network (NorPEN), Tampere
+    kind: participation
+  - event: Norwegian Epidemiological Association (NOFE)
+    title: Exploring the accessibility of Norwegian pharmacies before and after the liberalization of the pharmacy market
+  - year: 2021
+    event: NFIF conference, Svalbard
+    kind: poster
+    title: "Predicting somatic hospital admission in the Norwegian adult population: a population-based study"
+
+# ── Research groups ──────────────────────────────────────────
+research_groups:
+  - name: WHO Collaborating Centre for Drug Statistics Methodology
+    org: Department of Drug Statistics, Norwegian Institute of Public Health
+    period: 2025–2026
+  - name: Drug Safety Group
+    org: Department of Drug Design and Pharmacology, University of Copenhagen
+    period: Aug–Dec 2023
+  - name: Health Data Laboratory (HDL)
+    org: Department of Informatics, UiT The Arctic University of Norway
+  - name: Clinical Pharmacy and Pharmacoepidemiology (IPSUM)
+    org: Department of Pharmacy, UiT The Arctic University of Norway
+
+# ── Grants, innovation & courses ─────────────────────────────
+grants:
+  - year: 2024
+    title: "UiT pre-project grant: AMER, Automatic Medical Entity Recognizer in medicinal Norwegian text"
+    amount: 100K NOK
+  - year: 2022
+    title: Norsk Farmasøytisk Selskap (NFS) support
+    amount: 20K NOK
+  - year: 2020
+    title: Norsk Farmasøytisk Selskap (NFS) support
+    amount: 20K NOK
+innovation:
+  - year: 2023
+    title: "Invention disclosure (DOFI): Automated medical entity recognizer in Norwegian language text"
+    detail: Main inventor · Norinnova, UiT, UNN
+  - year: 2022
+    title: "Innovation project: Automatic Medical Entity Recognizer (AMER)"
+  - year: 2019
+    title: "Invention disclosure (DOFI): Adverse drug reaction prescription support system"
+    detail: Contributing inventor · Norinnova, UiT
+courses:
+  - title: OMOP CDM and Standardised Vocabularies
+    detail: EHDEN Academy, 2026
+  - title: "A Crash Course in Causality: Inferring Causal Effects from Observational Data"
+    detail: University of Pennsylvania, Coursera, 2026
+  - title: Essential Causal Inference Techniques for Data Science
+    detail: Coursera, 2026
+  - title: Databases and SQL for Data Science with Python
+    detail: IBM, Coursera, 2026
+  - title: Learn SQL
+    detail: Codecademy, 2026
+  - title: Understanding and Visualizing Data with Python
+    detail: University of Michigan, Coursera, 2026
+  - title: Understanding Research Methods
+    detail: University of London, Coursera, 2026
+  - title: AI and Machine Learning in Healthcare Summer School
+    detail: Cambridge Centre for AI in Medicine, University of Cambridge, 2023
+  - title: Utdanningsfaglig kompetanse for stipendiater (30 hours)
+    detail: UiT The Arctic University of Norway, 2022
+
+# ── AI portfolio ─────────────────────────────────────────────
+# kind: model | nlp | llm | tool | package | research | education | teaching | innovation | grant
+# year and url are optional.
+ai_portfolio:
+  intro: >-
+    PhD in pharmacoepidemiology and machine learning (UiT, 2025). AI work spans
+    machine-learning prediction of hospital admissions from linked Norwegian
+    registries, network-modularity encoding of healthcare coding systems for ML
+    models, automatic medical entity recognition in Norwegian text (AMER), and
+    studies of ChatGPT in pharmacy education.
+  highlights:
+    - kind: model
+      year: 2021–2025
+      title: "PhD: Predicting Norwegian elderly hospitalizations using machine learning"
+      text: Predictive modelling and evaluation of machine-learning models on linked Norwegian registries (LMR, NPR, KPR).
+      url: https://hdl.handle.net/10037/37007
+    - kind: research
+      year: 2021–2024
+      title: "Systematic review: machine learning to predict hospitalizations"
+      text: Registered on PROSPERO (CRD42021276721), presented at ISPW 2022 and published in PLOS ONE (2024).
+      url: https://doi.org/10.1371/journal.pone.0309175
+    - kind: research
+      year: 2022–2026
+      title: Modularity encoding for machine-learning models
+      text: Uses network-analysis modularity to group healthcare coding systems and reduce dimensionality in ML models; ICPE 2022 talk, ERCSP article (2024), Elsevier chapter (2026) and a Python package.
+      url: https://doi.org/10.1016/j.rcsop.2024.100463
+    - kind: nlp
+      year: 2022–2024
+      title: "AMER: Automatic Medical Entity Recognizer"
+      text: Medical entity recognition in Norwegian text; main inventor on the invention disclosure (2023), UiT pre-project grant of 100K NOK (2024), and a web app.
+      url: https://amerapp.streamlit.app/
+    - kind: llm
+      year: 2024
+      title: ChatGPT as a learning tool for pharmacy students
+      text: Randomized controlled trial with pharmacy students in Tromsø; presented at EAFP 2024 and published in ERCSP (2024).
+      url: https://doi.org/10.1016/j.rcsop.2024.100478
+    - kind: education
+      year: 2023
+      title: AI and Machine Learning in Healthcare Summer School
+      text: Cambridge Centre for AI in Medicine, University of Cambridge.
+    - kind: teaching
+      title: The Journey of Large Language Models
+      text: Interactive teaching platform on large language models.
+      url: https://howllmswork.streamlit.app/
+    - kind: tool
+      year: 2025
+      title: AI-powered ATC classifier (ATC Dashboard)
+      text: Proposes ATC codes for new substances from their INN name, indication, mechanism and route of administration, with confidence scoring, reasoning and batch processing.
+      url: https://mohsenaskar-atc-dashboard.hf.space/
+    - kind: tool
+      title: Norwegian Older Patients Admission Prediction App
+      text: Web app for predicting hospital admission of older patients in Norway.
+      url: https://predict-nor-elderly-hosp.streamlit.app/
+
+# ── Developing ───────────────────────────────────────────────
+developing:
+  skills:            # shown as the skills.describe() table
+    code: [Python, R, Stata, SQL, SAS, SPSS]
+    methods: [machine learning, network analysis, causal inference, NLP, dimensionality reduction]
+    data: [Norwegian & Danish health registries, ATC/DDD, OMOP CDM, health coding systems]
+    tools: [Gephi, QGIS, Streamlit]
+  packages_docs: https://mohsenaskar.github.io/python-libraries-docs/
+  packages:
+    - name: modularity-encoding
+      description: Groups healthcare coding systems by network modularity to cut dimensionality in ML models.
+      url: https://pypi.org/project/modularity-encoding/
+    - name: stata-codebook
+      description: Descriptive summaries of data frames, modelled on Stata’s codebook command.
+      url: https://pypi.org/project/stata-codebook/
+    - name: Audio2Topics
+      description: "From recorded interviews to topics: transcription, topic modelling and reports."
+      url: https://pypi.org/project/audio2topics/
+    - name: mydataviewer-GUI
+      description: Lightweight real-time data viewer for Python, inspired by Stata’s browse window.
+      url: https://pypi.org/project/mydataviewer-GUI/
+    - name: assumption-sheriff
+      description: Automatically checks the assumptions behind statistical tests.
+      url: https://pypi.org/project/assumption-sheriff/
+  apps:
+    - name: Older Patients Admission Prediction
+      description: Hospital-admission risk for older Norwegians, built on the PhD models.
+      url: https://predict-nor-elderly-hosp.streamlit.app/
+    - name: AMER
+      description: Automatic medical entity recognition in Norwegian text.
+      url: https://amerapp.streamlit.app/
+    - name: TM-App
+      description: Topic modelling for qualitative research data.
+      url: https://tm-app-exp.streamlit.app/
+    - name: NorHealthSim
+      description: Simulates Norwegian health-register data (LMR, KPR, NPR, Cause of Death Register).
+      url: https://mohsenaskar-norhealthsim.hf.space
+
+  # Tools built at NIPH / WHO Collaborating Centre (hosted on Hugging Face)
+  work_apps_launcher: https://mohsenaskar-app-launcher.hf.space/
+  work_apps:
+    - name: ATC Dashboard
+      description: ATC system explorer with batch classification, tree navigation and visualisation.
+      url: https://mohsenaskar-atc-dashboard.hf.space/
+    - name: FEST Parser
+      description: Flexible query and extraction tool for the Norwegian FEST pharmaceutical database, human and veterinary.
+      url: https://mohsenaskar-fest-parser.hf.space/
+    - name: Farmalogg Control
+      description: Automated error detection for Farmalogg drug-registry files — ATC codes, substance names, DDD values and statistical factors.
+      url: https://mohsenaskar-farmalogg.hf.space/
+    - name: Auto SQL
+      description: SQL query builder with a schema catalogue for Norwegian health registers (LMR, NPR, Folkeregisteret).
+      url: https://mohsenaskar-autosql.hf.space/
+    - name: INN Interpreter
+      description: Parses INN names into stems, prefixes and infixes to support ATC classification decisions.
+      url: https://mohsenaskar-inn-interpreter.hf.space/
+    - name: T8
+      description: Converts patients' medication text from the Tromsø Study (Tromsø 8) into ATC codes.
+      # url: add the Hugging Face link here
+    - name: OMOP CDM Explorer
+      description: Explorer of OMOP CDM tables, columns and key relationships, with fuzzy search, for writing correct SQL against OMOP-mapped health data.
+      url: https://mohsenaskar-omd-cmd-explorer.hf.space/
+
+# ── Teaching ─────────────────────────────────────────────────
+teaching:
+  courses:
+    - title: FAR-2202 Pharmacology
+      detail: Mentor for group work, UiT
+    - title: HEL-0700 Collaboration, ethics and academic skills in health and social sciences
+      detail: Teaching and mentoring group work, UiT (2022, 2024)
+  supervision:
+    - title: Network analysis modularity to analyse comorbidity patterns in the Norwegian elderly
+      detail: Master thesis 2022/2023 · main supervisor
+    - title: Use of chatbots for learning among pharmacy students
+      detail: Master thesis 2023/2024 · co-supervisor
+    - title: Developing a system for deploying NLP applications on the ICT infrastructure
+      detail: Master thesis 2023/2024 · co-supervisor
+    - title: "From transcripts to topics: integrating topic modelling into qualitative interview research"
+      detail: Master thesis 2024/2025 · co-supervisor
+  platforms:
+    - name: Interactive Epidemiology Platform
+      url: https://epidemiology-platform-pharmacy-students.streamlit.app/
+    - name: ML Algorithm Visualizer
+      url: https://ml-platform-for-pharmacy-students.streamlit.app/
+    - name: Chemistry Interactive Platform
+      url: https://chemistry-platform-pharamcy-students.streamlit.app/
+    - name: The Journey of Large Language Models
+      url: https://howllmswork.streamlit.app/
+    - name: FAR-2402 Drug Formulation & Release
+      url: https://far-2402-labhefte.streamlit.app/

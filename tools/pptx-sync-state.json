@@ -1,0 +1,550 @@
+{
+ "updated": "2026-12-30T13:15:17",
+ "sections": {
+  "about": [
+   {
+    "value": "My profile combines pharmacy, epidemiology, data analysis, Machine Learning, and development of analytical tools. I have experience with analyses of medication use, multimorbidity, polypharmacy, healthcare coding systems, and registry data. I have also developed several packages, web applications. I am motivated by work where methodological competence is translated into knowledge that can support health administration and public health decision-making."
+   }
+  ],
+  "competencies": [
+   {
+    "value": "Pharmacoepidemiology and registry-based health research"
+   },
+   {
+    "value": "Analysis of linked health registries and population-based studies"
+   },
+   {
+    "value": "Advanced statistical analysis including Machine Learning, Network analysis, causal inference, and experience with different health coding systems"
+   },
+   {
+    "value": "Medication use, polypharmacy, multimorbidity analysis, modularity detection, and dimensionality reduction"
+   },
+   {
+    "value": "Developing methods within data analysis and health research"
+   },
+   {
+    "value": "Data analysis with different tools including Stata, Python, R and SQL"
+   },
+   {
+    "value": "Scientific publications, report writing, protocols, analysis plans, documentation of analytical workflows"
+   },
+   {
+    "value": "Previous work with reporting to health authorities through position at FHI"
+   },
+   {
+    "value": "Supervision, teaching and interdisciplinary collaboration nationally and internationally"
+   },
+   {
+    "value": "Developing tools, packages, web applications, reproducible/automated workflow"
+   }
+  ],
+  "journey": [
+   {
+    "type": "education",
+    "start": 2002,
+    "end": 2007,
+    "title": "Bachelor degree in pharmaceutical sciences",
+    "org": "Mansoura university, Egypt"
+   },
+   {
+    "type": "work",
+    "start": 2007,
+    "end": 2010,
+    "title": "Pharmacist"
+   },
+   {
+    "type": "work",
+    "start": 2010,
+    "end": 2012,
+    "title": "Pharmacy manager"
+   },
+   {
+    "type": "work",
+    "start": 2012,
+    "end": 2014,
+    "title": "Pharmacies region manager"
+   },
+   {
+    "type": "work",
+    "start": 2015,
+    "end": 2019,
+    "title": "Reseptarfarmasøyt"
+   },
+   {
+    "type": "education",
+    "start": 2017,
+    "end": 2019,
+    "title": "Master in Pharmacy",
+    "org": "The Arctic university of Norway UiT"
+   },
+   {
+    "type": "work",
+    "start": 2019,
+    "end": 2020,
+    "title": "Provisorfarmasøyt"
+   },
+   {
+    "type": "education",
+    "start": 2021,
+    "end": 2025,
+    "title": "PhD candidate",
+    "org": "The Arctic university of Norway UiT"
+   },
+   {
+    "type": "work",
+    "start": 2021,
+    "end": 2025,
+    "title": "PhD candidate"
+   },
+   {
+    "type": "work",
+    "start": 2024,
+    "title": "NordicRWE"
+   },
+   {
+    "type": "work",
+    "start": 2025,
+    "title": "Lecturer",
+    "org": "UiT"
+   },
+   {
+    "type": "work",
+    "start": 2025,
+    "title": "Senior Advisor",
+    "org": "FHI"
+   },
+   {
+    "type": "work",
+    "start": 2026,
+    "title": "Researcher",
+    "org": "FHI"
+   },
+   {
+    "type": "work",
+    "start": 2026,
+    "title": "Researcher",
+    "org": "UiT"
+   }
+  ],
+  "research": [
+   {
+    "year": 2021,
+    "type": "protocol",
+    "title": "Predicting somatic hospital admission in the Norwegian adult population – a population-based study",
+    "venue": "PhD project protocol"
+   },
+   {
+    "year": 2021,
+    "type": "protocol",
+    "title": "Using machine learning for predicting the risk for hospital admissions: A systematic review",
+    "venue": "Study protocol. International prospective register of systematic reviews PROSPERO, reg. no. CRD42021276721"
+   },
+   {
+    "year": 2021,
+    "type": "article",
+    "title": "An introduction to network analysis for studies of medication use",
+    "venue": "Research in Social and Administrative Pharmacy (RSAP)",
+    "doi": "10.1016/j.sapharm.2021.06.021"
+   },
+   {
+    "year": 2022,
+    "type": "chapter",
+    "title": "Using network analysis in pharmacy and health services research",
+    "venue": "« Contemporary Research Methods in Pharmacy and Health Services », published in Elsevier (Academic press), ISBN: 9780323918886"
+   },
+   {
+    "year": 2023,
+    "type": "article",
+    "title": "Interoperable synthetic health data with SyntHIR to enable the development of CDSS tools",
+    "venue": "Arxiv",
+    "doi": "10.48550/arXiv.2308.02613"
+   },
+   {
+    "year": 2024,
+    "type": "article",
+    "title": "Using network analysis modularity to group health code systems and decrease dimensionality in machine learning models",
+    "venue": "Exploratory Research in Clinical and Social Pharmacy (ERCSP)",
+    "doi": "10.1016/j.rcsop.2024.100463"
+   },
+   {
+    "year": 2024,
+    "type": "article",
+    "title": "Short-term learning effect of ChatGPT on pharmacy students' learning",
+    "venue": "Exploratory Research in Clinical and Social Pharmacy (ERCSP)",
+    "doi": "10.1016/j.rcsop.2024.100478"
+   },
+   {
+    "year": 2024,
+    "type": "article",
+    "title": "Using machine learning methods to predict all-cause somatic hospitalizations in adults: A systematic review",
+    "venue": "PLOS ONE",
+    "doi": "10.1371/journal.pone.0309175"
+   },
+   {
+    "year": 2024,
+    "type": "article",
+    "title": "Low-Dose Aspirin and Risk of Anemia in Older Adults: Insights from a Target Trial and Cohort Study from the Danish Registries",
+    "venue": "European Heart Journal - Quality of Care and Clinical Outcomes (EHJ-QCCO)",
+    "doi": "10.1093/ehjqcco/qcae089"
+   },
+   {
+    "year": 2025,
+    "type": "article",
+    "title": "Exploring multimorbidity patterns in older hospitalized Norwegian patients using network analysis modularity",
+    "venue": "Medical Journal of Health Informatics (IJMI)",
+    "doi": "10.1016/j.ijmedinf.2025.105954"
+   },
+   {
+    "type": "manuscript",
+    "title": "Machine Learning-Based Prediction of Non-elective Hospitalizations in older Norwegians patients: A Multi-Register Study Using Ensemble Methods",
+    "venue": "Manuscript"
+   },
+   {
+    "year": 2026,
+    "type": "chapter",
+    "title": "Modularity Encoding: A network-based approach for representing Healthcare Coding Systems in Machine Learning models",
+    "venue": "Contemporary Research Methods in Pharmacy and Health Services - Volume 2",
+    "doi": "10.1016/B978-0-443-44607-8.00033-9"
+   },
+   {
+    "year": 2023,
+    "type": "report",
+    "title": "Utvikling av reisetid til nærmeste apotek mellom 2002 og 2022",
+    "venue": "A report to the public committee for investigation of the pharmacy of the future, the Norwegian Department of Health and Care,, “NOU : 2 Fremtidens apotek – fleksibelt og forsvarlig, Vedlegg 1: Utvikling av reisetid til nærmeste apotek mellom og \"",
+    "url": "https://www.regjeringen.no/no/dokumenter/nou-2023-2/id2960868/"
+   },
+   {
+    "year": 2026,
+    "type": "report",
+    "title": "Folkehelserapporten 2026: Samtidig bruk av flere legemidler (polyfarmasi)",
+    "url": "https://www.fhi.no/he/fr/folkehelserapporten/samfunn/legemiddelbruk/#samtidig-bruk-av-flere-legemidler-polyfarmasi"
+   },
+   {
+    "year": 2020,
+    "type": "abstract",
+    "title": "Network analysis of interacting medication use in elderly persons in Norway",
+    "venue": "PHARMACOEPIDEMIOLOGY AND DRUG SAFETY, volume 29, pages 295"
+   },
+   {
+    "type": "abstract",
+    "title": "Using machine learning methods to predict all-cause somatic hospital admissions and readmissions in adults: A systematic review",
+    "venue": "Research in Social and Administrative Pharmacy (RSAP)"
+   },
+   {
+    "year": 2021,
+    "type": "dataset",
+    "title": "Replication Data for: \"An introduction to network analysis for studies of medication use\" edge lists Dataset",
+    "venue": "UiT repository",
+    "doi": "10.18710/1OUTYI"
+   },
+   {
+    "year": 2024,
+    "type": "dataset",
+    "title": "Replication Data for: Exploring multimorbidity patterns in older hospitalized Norwegian patients using network analysis modularity",
+    "venue": "UiT repository",
+    "doi": "10.18710/XGZKU5"
+   },
+   {
+    "year": 2019,
+    "type": "thesis",
+    "title": "Network Analysis: an approach to the study of drug-drug relations. Co-medication in Norwegian elderly and severe drug-drug interactions as examples",
+    "venue": "Master thesis, The arctic University of Norway, UiT",
+    "url": "https://munin.uit.no/handle/10037/21405"
+   },
+   {
+    "year": 2025,
+    "type": "thesis",
+    "title": "Predicting Norwegian elderly hospitalizations using Machine Learning",
+    "venue": "PhD thesis, The arctic University of Norway, UiT",
+    "url": "https://hdl.handle.net/10037/37007"
+   }
+  ],
+  "conferences": [
+   {
+    "year": 2021,
+    "event": "NFIF Svalbard conference",
+    "kind": "poster",
+    "title": "Predicting somatic hospital admission in the Norwegian adult population: A population-based study"
+   },
+   {
+    "year": 2022,
+    "event": "The International Social Pharmacy Workshop conference (ISPW)",
+    "kind": "talk",
+    "title": "Using machine learning methods to predict all-cause somatic hospital admissions and readmissions in adults: A systematic review"
+   },
+   {
+    "year": 2022,
+    "event": "The International Conference on Pharmacoepidemiology conference (ICPE)",
+    "kind": "talk",
+    "title": "Using network analysis modularity to represent health code systems in machine learning models"
+   },
+   {
+    "event": "The Norwegian Epidemiological Association (NOFE) conference",
+    "title": "Exploring the accessibility of Norwegian pharmacies before and after the liberalization of the pharmacy market"
+   },
+   {
+    "year": 2022,
+    "event": "Nordic PharmacoEpidemiological Network (NorPEN) conference (Tampere)",
+    "kind": "participation"
+   },
+   {
+    "year": 2023,
+    "event": "Nordic PharmacoEpidemiological Network (NorPEN) conference",
+    "title": "Low-Dose Aspirin and Risk of Anemia in Older Individuals: A Based-Cohort Study from the Danish Registries"
+   },
+   {
+    "year": 2024,
+    "event": "European Association of Faculties Pharmacists (EAFP) Bergen",
+    "title": "The potential of ChatGPT as a learning tool - A randomized controlled trial of pharmacy students in Tromsø"
+   },
+   {
+    "year": 2024,
+    "event": "Nordic PharmacoEpidemiological Network (NorPEN) conference",
+    "kind": "participation"
+   },
+   {
+    "year": 2026,
+    "event": "The International Conference on Pharmacoepidemiology conference (ISPE)",
+    "kind": "participation"
+   }
+  ],
+  "research_groups": [
+   {
+    "name": "Clinical Pharmacy and Pharmacoepidemiology (IPSUM)",
+    "org": "Pharmacy Department, Faculty of Health Sciences, The Arctic University of Norway (UiT)"
+   },
+   {
+    "name": "Health Data Laboratory Group (HDL)",
+    "org": "Department of Informatics, Faculty of Science and Technology, The Arctic University of Norway (UiT)"
+   },
+   {
+    "name": "Drug Safety Group",
+    "org": "Department of Drug Design and Pharmacology, Copenhagen University",
+    "period": "Aug.-Dec. 2023"
+   },
+   {
+    "name": "WHO Collaborating Center",
+    "org": "Department Drug Statistics, The Norwegian Institute for Public Health",
+    "period": "Sep. 2025 - still"
+   }
+  ],
+  "grants": [
+   {
+    "year": 2020,
+    "title": "Norsk Farmasøytisk Selskap NFS support",
+    "amount": "20K NOK"
+   },
+   {
+    "year": 2022,
+    "title": "Norsk Farmasøytisk Selskap NFS support",
+    "amount": "20K NOK"
+   },
+   {
+    "year": 2024,
+    "title": "Pre Project grant UiT for project AMER: Automatic Medical Entity Recognizer in medicinal Norwegian text",
+    "amount": "100K NOK"
+   }
+  ],
+  "innovation": [
+   {
+    "year": 2019,
+    "title": "Invention disclosure (DOFI): Adverse drug reaction prescription support system",
+    "detail": "Contributing inventor · Norinnove, UiT"
+   },
+   {
+    "year": 2023,
+    "title": "Invention disclosure (DOFI): Automated medical entity recognizer in Norwegian language text",
+    "detail": "Main inventor · Norrinova, UiT, UNN"
+   },
+   {
+    "year": 2022,
+    "title": "Innovation project: Automatic Medical Entity Recognizer (AMER)"
+   }
+  ],
+  "courses": [
+   {
+    "title": "AI and Machine Learning in Healthcare Summer School",
+    "detail": "Cambridge Centre for AI in Medicine, University of Cambridge, 2023"
+   },
+   {
+    "title": "Understanding Research Methods",
+    "detail": "University of London, Coursera, 2026"
+   },
+   {
+    "title": "Understanding and visualizing data with Python",
+    "detail": "University of Michigan, Coursera, 2026"
+   },
+   {
+    "title": "Utdanningsfaglig kompetanse for stipendiater",
+    "detail": "30 hours, The Arctic University of Norway (UiT), 2022"
+   },
+   {
+    "title": "Learn SQL Course",
+    "detail": "Code academy, 2026"
+   },
+   {
+    "title": "Databases and SQL for Data Science with Python",
+    "detail": "IBM, Coursera, 2026"
+   },
+   {
+    "title": "OMOP CDM and Standardised Vocabularies course",
+    "detail": "EHDEN Academy, 2026"
+   },
+   {
+    "title": "A Crash Course in Causality: Inferring Causal Effects from Observational Data",
+    "detail": "University of Pennsylvania- Coursera, 2026"
+   },
+   {
+    "title": "Essential Causal Inference Techniques for Data Science",
+    "detail": "Coursera, 2026"
+   }
+  ],
+  "teaching_courses": [
+   {
+    "title": "FAR-2202 Farmakologi",
+    "detail": "mentor for group work"
+   },
+   {
+    "title": "HEL-0700 Samhandling, etikk og grunnleggende akademiske ferdigheter i helse– og sosialfag",
+    "detail": "teaching/mentoring group work 2022, 2024"
+   }
+  ],
+  "supervision": [
+   {
+    "title": "Network analysis modularity to analyze comorbidity patterns in the Norwegian elderly",
+    "detail": "Master thesis 2022/2023 · main supervisor"
+   },
+   {
+    "title": "Bruk av chat botter for læring blant farmasistudenter",
+    "detail": "Master thesis 2023/2024 · co-supervisor"
+   },
+   {
+    "title": "Developing a system of deploying NLP applications on the ICT infrastructure",
+    "detail": "Master thesis 2023/2024 · co-supervisor"
+   },
+   {
+    "title": "From transcripts to topics: Integrating topic modeling into qualitative interview research",
+    "detail": "Master thesis 2024/2025 · co-supervisor"
+   }
+  ],
+  "packages": [
+   {
+    "name": "modularity-encoding",
+    "url": "https://pypi.org/project/modularity-encoding/"
+   },
+   {
+    "name": "stata-codebook",
+    "url": "https://pypi.org/project/stata-codebook/"
+   },
+   {
+    "name": "Audio2Topics",
+    "url": "https://pypi.org/project/audio2topics/"
+   },
+   {
+    "name": "mydataviewer-GUI",
+    "url": "https://pypi.org/project/mydataviewer-GUI/"
+   },
+   {
+    "name": "assumption-sheriff",
+    "url": "https://pypi.org/project/assumption-sheriff/"
+   }
+  ],
+  "apps": [
+   {
+    "name": "TM-App",
+    "url": "https://tm-app-exp.streamlit.app/",
+    "description": "Topic Modelling Application website"
+   },
+   {
+    "name": "AMER",
+    "url": "https://amerapp.streamlit.app/"
+   },
+   {
+    "name": "Norwegian Older Patients Admission Prediction App",
+    "url": "https://predict-nor-elderly-hosp.streamlit.app/"
+   }
+  ],
+  "platforms": [
+   {
+    "name": "Interactive Epidemiology Platform",
+    "url": "https://epidemiology-platform-pharmacy-students.streamlit.app/"
+   },
+   {
+    "name": "ML Algorithm Visualizer Platform",
+    "url": "https://ml-platform-for-pharmacy-students.streamlit.app/"
+   },
+   {
+    "name": "Bio pharmacy interactive Platform",
+    "url": "https://ml-platform-for-pharmacy-students.streamlit.app/"
+   },
+   {
+    "name": "Chemistry interactive Platform",
+    "url": "https://chemistry-platform-pharamcy-students.streamlit.app/"
+   },
+   {
+    "name": "The Journey of Large Language Models",
+    "url": "https://howllmswork.streamlit.app/"
+   },
+   {
+    "name": "Interactive Epidemiology Concepts",
+    "url": "https://epidemiology-platform-pharmacy-students.streamlit.app/"
+   },
+   {
+    "name": "FAR-2402: Drug Formulation and Release Visualization Tool",
+    "url": "https://far-2402-labhefte.streamlit.app/"
+   }
+  ],
+  "work_apps": [
+   {
+    "name": "ATC Dashboard",
+    "description": "ATC system explorer with batch classification, XML-like tree navigation, and visualization.",
+    "url": "https://mohsenaskar-atc-dashboard.hf.space"
+   },
+   {
+    "name": "FEST Parser",
+    "description": "Flexible query and extraction tool for the Norwegian FEST pharmaceutical database.",
+    "url": "https://mohsenaskar-fest-parser.hf.space"
+   },
+   {
+    "name": "INN Analyser & Look-up",
+    "description": "Parses INN names into constituent stems, prefixes, and infixes to support ATC classification decisions.",
+    "url": "https://mohsenaskar-inn-interpreter.hf.space"
+   },
+   {
+    "name": "Farmalogg Files Validator",
+    "description": "Automated error-detection tool for Farmalogg pharmaceutical Excel datasets.",
+    "url": "https://mohsenaskar-farmalogg.hf.space"
+   },
+   {
+    "name": "Fiskemedisiner Årlig Rapport",
+    "description": "Calculates and generates annual fish drug usage statistics for Norwegian veterinary reportingVet.",
+    "url": "https://mohsenaskar-fisketall.hf.space"
+   },
+   {
+    "name": "ATC-codes application XML Converter",
+    "description": "Parses incoming .eml new ATC codes application forms and converts them to WHO-compliant XML for submission.",
+    "url": "https://mohsenaskar-xml-converter.hf.space"
+   },
+   {
+    "name": "OMOP CMD tables explorer",
+    "description": "Interactive explorer with clickable tables, full column and key-relationship views, and fuzzy search built to help making correct SQL queries against OMOP-mapped health data.",
+    "url": "https://mohsenaskar-omd-cmd-explorer.hf.space"
+   },
+   {
+    "name": "Norwegian Health register Simulator platform (NorHealthSim)",
+    "description": "A platform for simulating Norwegian Health registers data. Currenlty, the platform can simulate data from LMR, KPR, NPR and death register.",
+    "url": "https://mohsenaskar-norhealthsim.hf.space"
+   },
+   {
+    "name": "Grossist difference (GrossistDiff)",
+    "description": "The app can investigate the possible reasons for differences between grossist files form different periods. It introduces a summary of differences in sales, packages, reduction or increasing of drug consumption.",
+    "url": "https://mohsenaskar-grossistdiff.hf.space"
+   },
+   {
+    "name": "KRL-Løsning demo",
+    "description": "A demo of suggested design of KRL solution to monitor narcotic drugs use. The app was designed in relation to the national plan for monitoring narcotic medicines use.",
+    "url": "https://mohsenaskar-krl-demo.hf.space"
+   }
+  ]
+ }
+}

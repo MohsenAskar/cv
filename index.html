@@ -1,0 +1,645 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohsen Askar — CV</title>
+<meta name="description" content="CV of Mohsen Askar, PhD — pharmacist and researcher in pharmacoepidemiology and machine learning.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  /* ── Design tokens ─────────────────────────────── */
+  :root{
+    --paper:#FBFBF9; --card:#FFFFFF; --line:#E3E5E0; --line-soft:#F0F1EE;
+    --ink:#14171C; --text:#22262E; --muted:#5A606B; --faint:#8A8F98;
+    --edu:#0F6E6E; --work:#C2571A; --res:#2B3A67;
+    --edu-t:#CFE3E1; --work-t:#F2D9C8; --res-t:#D3D8E6;
+    --accent:#0F6E6E; --accent-dark:#0A4F4F;
+    --serif:'Newsreader', Georgia, serif;
+    --sans:'IBM Plex Sans', system-ui, sans-serif;
+    --mono:'IBM Plex Mono', ui-monospace, monospace;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--text);font:16px/1.55 var(--sans)}
+  a{color:var(--accent)} a:hover{color:var(--accent-dark)}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 32px}
+  h1,h2,h3{font-family:var(--serif);font-weight:500;color:var(--ink);margin:0}
+  .mono{font-family:var(--mono)}
+  .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+
+  /* ── Header ───────────────────────────────────── */
+  .topbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:22px 0;font-size:14px}
+  .topbar nav{display:flex;flex-wrap:wrap;gap:22px}
+  .topbar nav a{color:var(--text);text-decoration:none}
+  .topbar nav a:hover{color:var(--accent)}
+  .btn-link{background:none;border:0;padding:0;font:inherit;font-weight:600;color:var(--accent);cursor:pointer}
+
+  /* ── Hero ─────────────────────────────────────── */
+  .hero{display:flex;flex-wrap:wrap;gap:40px;align-items:center;padding:48px 0 40px}
+  .photo{flex:0 0 168px;width:168px;height:168px;border-radius:50%;overflow:hidden;background:var(--line-soft);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;position:relative}
+  .photo img{width:100%;height:100%;object-fit:cover;display:block}
+  .photo .ph{display:flex;flex-direction:column;align-items:center;gap:4px;color:var(--faint);font-size:12px;text-align:center}
+  .photo .ph svg{width:44px;height:44px}
+  .hero-main{flex:999 1 480px;min-width:0;display:flex;flex-direction:column;gap:16px}
+  .hero h1{font-size:clamp(44px,7vw,72px);line-height:1;letter-spacing:-.02em}
+  .tagline{font-family:var(--serif);font-size:clamp(19px,2.3vw,24px);line-height:1.38;color:#3A3F48;margin:0;max-width:720px}
+  .links{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:14px;font-weight:500}
+  .ilink{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:#4A505B;transition:color .15s,border-color .15s,transform .15s}
+  .ilink:hover{color:var(--accent);border-color:var(--accent);transform:translateY(-1px)}
+  .ilink svg{width:19px;height:19px;display:block}
+  .now{flex:1 1 220px;display:flex;flex-direction:column;gap:4px;font-size:14px;color:var(--muted)}
+  .now strong{color:var(--ink)}
+
+  /* ── Profile ──────────────────────────────────── */
+  .about{display:flex;flex-wrap:wrap;gap:24px 56px;padding:28px 0 8px;border-top:1px solid var(--line);scroll-margin-top:16px}
+  .about-text{flex:1 1 380px;min-width:0}
+  .about-text p{font-family:var(--serif);font-size:19px;line-height:1.5;color:#3A3F48;margin:8px 0 0}
+  .about-comp{flex:1 1 440px;min-width:0}
+  .about-comp ul{margin:10px 0 0;padding:0;list-style:none;columns:2;column-gap:28px;font-size:14px;line-height:1.4}
+  .about-comp li{position:relative;padding:4px 0 4px 14px;break-inside:avoid}
+  .about-comp li::before{content:'';position:absolute;left:0;top:11px;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+  #journey{margin-top:40px}
+
+  /* ── Journey ──────────────────────────────────── */
+  section{scroll-margin-top:16px}
+  .sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:16px}
+  .sec-head h2{font-size:34px}
+  .legend{display:flex;flex-wrap:wrap;gap:16px;font-size:13px;color:var(--muted)}
+  .legend span{display:inline-flex;align-items:center;gap:6px}
+  .legend svg{width:18px;height:18px}
+  /* One line, three rows: education above, work on the main line,
+     research below. Each milestone: 44 px outlined icon circle + label. */
+  .timeline-box{background:var(--card);border:1px solid var(--line);overflow-x:auto;overflow-y:hidden}
+  .timeline{position:relative}
+  .lane-line{position:absolute;left:0;right:0;height:0;border-top:1px dashed var(--line)}
+  .lane-line.main{border-top:2px solid var(--line);margin-top:-1px}
+  .span{position:absolute;height:8px;margin-top:-4px;border-radius:4px}
+  .region{position:absolute;top:0;bottom:0;display:flex;align-items:flex-end;padding:0 0 7px 6px;border-left:1px dashed #D5D8D2;font:10px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--faint)}
+  .ms{position:absolute;padding:0;margin:0;border:0;background:none;font:inherit;color:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:5px}
+  .ms.education{color:var(--edu)} .ms.work{color:var(--work)} .ms.research{color:var(--res)}
+  .ms .dot{flex:none;width:44px;height:44px;border-radius:50%;border:2px solid currentColor;background:var(--card);display:flex;align-items:center;justify-content:center;transition:transform .15s, box-shadow .15s}
+  .ms .dot svg{width:21px;height:21px}
+  .ms:hover .dot{transform:scale(1.08)}
+  .ms[aria-pressed="true"] .dot{background:currentColor;box-shadow:0 0 0 3px var(--card),0 0 0 5px currentColor}
+  .ms[aria-pressed="true"] .dot svg{color:#fff}
+  .ms:focus-visible{outline-offset:3px}
+  .ms .lt{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;text-align:center;font:500 12px/1.25 var(--sans);color:var(--ink);background:var(--card)}
+  .ms .ly{font:11px/1.3 var(--mono);color:var(--muted);background:var(--card);white-space:nowrap}
+  .ms[aria-pressed="true"] .lt{color:currentColor}
+  .detail{margin-top:16px;background:var(--card);border:1px solid var(--line);border-top:3px solid var(--edu);padding:22px 28px;display:flex;flex-wrap:wrap;gap:8px 32px;align-items:baseline}
+  .detail .when{flex:0 0 120px;font:14px var(--mono)}
+  .detail .body{flex:999 1 420px;min-width:0;display:flex;flex-direction:column;gap:4px}
+  .detail .ttl{font-family:var(--serif);font-size:24px;color:var(--ink)}
+  .detail .org{font-size:14px;color:var(--muted)}
+  .hint{font-size:13px;color:var(--muted);margin:8px 0 0}
+
+  /* ── Tabs ─────────────────────────────────────── */
+  .band{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:56px}
+  .tablist{display:flex;flex-wrap:wrap;gap:4px;border-bottom:1px solid var(--line);margin-bottom:28px}
+  .tab{min-height:48px;padding:0 20px;border:0;border-bottom:3px solid transparent;background:none;font:24px var(--serif);color:var(--muted);cursor:pointer;margin-bottom:-1px}
+  .tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent)}
+  .panel[hidden]{display:none}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+  .chip{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid #CDD0CA;background:var(--card);color:var(--text);font:14px var(--sans);cursor:pointer}
+  .chip .n{font:12px var(--mono);opacity:.8;margin-left:4px}
+  .chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+  .pub{display:flex;gap:20px;padding:16px 0;border-top:1px solid var(--line)}
+  .pub .yr{flex:0 0 52px;font:13px var(--mono);color:var(--muted);padding-top:3px}
+  .pub .t{font-family:var(--serif);font-size:19px;line-height:1.35;color:var(--ink);display:block}
+  .pub .meta{font-size:13px;color:var(--muted)}
+  .kind{font:11px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--work)}
+
+  .cell{background:#14171C;color:#E6E8EC;border-radius:8px;overflow:hidden;font:14px var(--mono);margin-bottom:32px}
+  .cell .in{padding:12px 20px;border-bottom:1px solid #2A2F38;color:#9AA1AD}
+  .cell .in b{color:#7FD3C6;font-weight:400}
+  .cell .out{padding:12px 20px 18px;overflow-x:auto}
+  .cell table{border-collapse:collapse;width:100%;min-width:560px}
+  .cell th{color:#9AA1AD;font-weight:400;text-align:left;padding:6px 12px 6px 0}
+  .cell td{padding:8px 12px 8px 0;border-top:1px solid #2A2F38;vertical-align:top}
+  .cell td:first-child{color:#F2B27A}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:12px 0 32px}
+  .card{display:flex;flex-direction:column;gap:6px;padding:18px 20px;border:1px solid var(--line);text-decoration:none;color:var(--text)}
+  .card:hover{border-color:var(--accent)}
+  .card .nm{font:500 15px var(--mono);color:var(--accent)}
+  .card.app{background:#F4F6F3;border-color:transparent}
+  .card.app .nm{font:600 16px var(--sans);color:var(--ink)}
+  .card .d{font-size:14px;color:#3A3F48}
+  .sub{font-size:24px;margin-bottom:4px}
+  .cols{display:flex;flex-wrap:wrap;gap:40px}
+  .cols > div{flex:1 1 360px;min-width:0}
+  .item{padding:12px 0;border-top:1px solid var(--line)}
+  .item .t{display:block;font-family:var(--serif);font-size:18px;color:var(--ink)}
+  .item .m{font-size:13px;color:var(--muted)}
+  .item a{font-weight:500;text-decoration:none}
+
+  .ai-intro{font-family:var(--serif);font-size:20px;line-height:1.45;color:#3A3F48;max-width:780px;margin:0 0 24px}
+  .ai-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-bottom:8px}
+  .ai-card{display:flex;flex-direction:column;gap:6px;padding:18px 22px;border:1px solid var(--line);border-left:3px solid var(--accent);text-decoration:none;color:var(--text);background:var(--card)}
+  a.ai-card:hover{border-color:var(--accent)}
+  .ai-k{font:11px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--work)}
+  .ai-t{font-family:var(--serif);font-size:19px;line-height:1.3;color:var(--ink)}
+  .ai-d{font-size:14px;color:#3A3F48}
+
+  /* ── Footer ───────────────────────────────────── */
+  footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;padding:48px 0 64px;font-size:15px}
+  footer .big{font-family:var(--serif);font-size:28px;color:var(--ink)}
+  .error{max-width:720px;margin:80px auto;padding:24px;background:#FFF4EC;border:1px solid #F2D9C8;font-size:15px}
+
+  @media (max-width:640px){
+    .wrap{padding:0 20px}
+    .hero{gap:24px;padding-top:24px}
+    .photo{flex-basis:120px;width:120px;height:120px}
+    .about-comp ul{columns:1}
+    .tablist{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+    .tab{flex:none;padding:0 14px;font-size:21px}
+  }
+
+  /* ── Print / PDF ──────────────────────────────── */
+  .print-only{display:none}
+  .pinline{display:none}
+  @media print{
+    @page{size:A4;margin:16mm 16mm 18mm}
+    body{background:#fff;font-size:10.5pt}
+    .wrap{max-width:none;padding:0}
+    .topbar nav,.hint,.chips,.tablist,.timeline-box,.detail,#journey .legend{display:none!important}
+    .band{border:0;margin-top:12pt;background:#fff}
+    .panel[hidden]{display:block!important}
+    .print-only{display:block}
+    .panel{margin-bottom:12pt}
+    .hero{padding:0 0 10pt;gap:18pt}
+    .photo{flex-basis:90px;width:90px;height:90px}
+    .photo.empty{display:none}
+    .hero h1{font-size:30pt}
+    .tagline{font-size:12pt}
+    .sec-head h2,.print-only h2{font-size:17pt;margin:14pt 0 6pt}
+    .pub,.item,.card{break-inside:avoid}
+    .pub{padding:5pt 0}
+    .pub .t{font-size:11.5pt}
+    .cell{background:#fff;color:#000;border:1px solid #ccc}
+    .cell .in{color:#555;border-color:#ccc}
+    .cell td{border-color:#ddd}
+    .cell td:first-child{color:#000;font-weight:500}
+    .grid{grid-template-columns:1fr 1fr;gap:6pt;margin:6pt 0 12pt}
+    .card{padding:6pt 8pt}
+    .about{padding:6pt 0 0;gap:6pt 18pt}
+    .about-text{flex-basis:100%}
+    .about-text p{font-size:10.5pt;margin-top:3pt}
+    .about-comp{flex-basis:100%}
+    .about-comp ul{font-size:9.5pt;margin-top:3pt}
+    .about-comp li{padding:1pt 0 1pt 10pt}
+    .about-comp li::before{top:6pt;width:4pt;height:4pt}
+    #journey{margin-top:0}
+    .sub{font-size:13pt;margin:8pt 0 2pt}
+    .item{padding:2.5pt 0;break-inside:avoid}
+    .item .t{font-size:10pt;line-height:1.3}
+    .item .m{font-size:8.5pt}
+    .cols{gap:0 18pt}
+    .cols > div{flex:1 1 45%!important}
+    .pub .meta{font-size:8.5pt}
+    .card .d,.ai-d{font-size:9pt}
+    .ai-k{font-size:8pt}
+    .ai-intro{font-size:11pt;margin-bottom:6pt}
+    .ai-grid{grid-template-columns:1fr 1fr;gap:6pt}
+    .ai-card{padding:6pt 8pt;break-inside:avoid}
+    .ai-t{font-size:11.5pt}
+    a{color:#000;text-decoration:none}
+    .jlist{columns:2;column-gap:18pt}
+    .jlist div{break-inside:avoid;margin-bottom:5pt}
+    footer{padding:12pt 0 0;break-inside:avoid}
+    #journey .sec-head{display:none!important}
+    .pinline{display:inline}
+    footer{display:none!important}
+    .links{font-size:9.5pt;gap:2pt 12pt}
+    .ilink{width:auto;height:auto;border:0;border-radius:0;background:none;color:#000}
+    .ilink svg{display:none}
+    h2,h3,.sub{break-after:avoid;page-break-after:avoid}
+  }
+</style>
+</head>
+<body>
+<div id="app"><p class="wrap" style="padding:80px 32px;color:#5A606B">Loading CV…</p></div>
+
+<!-- YAML parser (js-yaml, MIT licence — see assets/js-yaml-LICENSE.txt) -->
+<script src="assets/js-yaml.min.js"></script>
+<script>
+(function () {
+  'use strict';
+  var DATA_FILE = 'cv.yaml';
+
+  /* ── Helpers ─────────────────────────────────── */
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function list(a) { return Array.isArray(a) ? a : []; }
+  var ICON = {
+    education: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5-10-5z"/><path d="M6 11v5c0 1.6 2.7 3 6 3s6-1.4 6-3v-5"/><path d="M22 9v6"/></svg>',
+    work: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"/><path d="M3 13h18"/></svg>',
+    research: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6"/><path d="M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/><path d="M7.5 15h9"/></svg>',
+    person: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>'
+  };
+  var TYPE_LABEL = { education: 'Education', work: 'Work', research: 'Research' };
+  var KIND = {
+    article: ['Article', 'Articles'], chapter: ['Book chapter', 'Chapters'],
+    report: ['Report', 'Reports'], thesis: ['Thesis', 'Theses'], dataset: ['Dataset', 'Datasets'],
+    protocol: ['Protocol', 'Protocols'], abstract: ['Abstract', 'Abstracts'], manuscript: ['Manuscript', 'Manuscripts']
+  };
+  // Profile-link icons (inline SVG). The icon is picked from the URL; set `icon:` on a link to override.
+  var LINK_ICON = {
+    scholar: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg>',
+    github: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>',
+    linkedin: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>',
+    orcid: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path fill="#fff" d="M7.2 9.7h1.75v7.5H7.2zM8.08 6.4a1.03 1.03 0 1 1 0 2.06 1.03 1.03 0 0 1 0-2.06zM10.7 9.7h2.85c2.55 0 3.95 1.7 3.95 3.75s-1.45 3.75-3.95 3.75H10.7zm1.75 1.5v4.5h1.05c1.55 0 2.25-1 2.25-2.25s-.75-2.25-2.25-2.25z"/></svg>',
+    researchgate: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="4" fill="currentColor"/><text x="12" y="16.3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#fff">RG</text></svg>',
+    website: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.6 3.9 5.8 3.9 9.5s-1.3 6.9-3.9 9.5c-2.6-2.6-3.9-5.8-3.9-9.5S9.4 5.1 12 2.5z"/></svg>'
+  };
+  function linkKind(l) {
+    if (l.icon && LINK_ICON[l.icon]) return l.icon;
+    var u = String(l.url || '').toLowerCase();
+    if (/scholar\.google\./.test(u)) return 'scholar';
+    if (/github\.com/.test(u)) return 'github';
+    if (/linkedin\.com/.test(u)) return 'linkedin';
+    if (/orcid\.org/.test(u)) return 'orcid';
+    if (/researchgate\.net/.test(u)) return 'researchgate';
+    return 'website';
+  }
+  // Icon on screen; "Label (address)" in print
+  function iconLink(l) {
+    var shortUrl = String(l.url).replace(/^https?:\/\/(www\.)?/, '').replace(/[?#].*$/, '').replace(/\/$/, '');
+    return '<a class="ilink" href="' + esc(l.url) + '" aria-label="' + esc(l.label) + '" title="' + esc(l.label) + '">' + LINK_ICON[linkKind(l)] +
+      '<span class="pinline">' + esc(l.label) + ' (' + esc(shortUrl) + ')</span></a>';
+  }
+  var CONF_KIND = { poster: 'Poster', talk: 'Talk', participation: 'Participation' };
+  // A list row: title plus a "·"-joined meta line (empty parts are skipped)
+  function itemHTML(title, parts) {
+    var meta = list(parts).filter(function (x) { return x != null && x !== ''; }).map(esc).join(' · ');
+    return '<div class="item"><span class="t">' + esc(title) + '</span>' + (meta ? '<span class="m">' + meta + '</span>' : '') + '</div>';
+  }
+  // An app card: a link when there is a URL, a plain card otherwise
+  function appCard(k) {
+    return k.url ? '<a class="card app" href="' + esc(k.url) + '"><span class="nm">' + esc(k.name) + ' ↗</span><span class="d">' + esc(k.description) + '</span></a>'
+      : '<div class="card app"><span class="nm">' + esc(k.name) + '</span><span class="d">' + esc(k.description) + '</span></div>';
+  }
+  var AI_KIND = { model: 'ML model', nlp: 'NLP', llm: 'LLM', tool: 'Tool', package: 'Package', research: 'Research', education: 'Training', teaching: 'Teaching', innovation: 'Innovation', grant: 'Grant' };
+  var NOW = new Date().getFullYear() + new Date().getMonth() / 12;
+
+  function endOf(m) { return m.end === 'present' ? NOW : (m.end == null ? null : Number(m.end)); }
+  function yearsText(m) {
+    var s = Math.floor(m.start);
+    if (m.end === 'present') return s + ' – now';
+    if (m.end == null) return String(s);
+    var e = Math.floor(m.end);
+    return e === s ? String(s) : s + '–' + e;
+  }
+
+  /* ── Render ──────────────────────────────────── */
+  function render(cv) {
+    var p = cv.profile || {};
+    var j = list(cv.journey).slice().sort(function (a, b) { return a.start - b.start; });
+    var dev = cv.developing || {};
+    var teach = cv.teaching || {};
+    var pubs = list(cv.research);
+    var ai = cv.ai_portfolio || {}, aiItems = list(ai.highlights);
+    var confs = list(cv.conferences), groups = list(cv.research_groups);
+    var grants = list(cv.grants), innov = list(cv.innovation), training = list(cv.courses);
+    var hasMore = grants.length || innov.length || training.length;
+
+    var h = '<div class="wrap">';
+    h += '<header class="topbar"><span class="mono" style="color:var(--muted)">' + esc(p.name) + ' · CV</span><nav aria-label="Sections">' +
+      '<a href="#about">Profile</a><a href="#journey">Journey</a><a href="#work">Portfolio</a><a href="#contact">Contact</a>' +
+      '<button class="btn-link" type="button" id="pdf">Download PDF</button></nav></header>';
+
+    // Hero
+    h += '<section class="hero">';
+    h += '<div class="photo empty" id="photo"><div class="ph">' + ICON.person + '<span>Photo</span></div></div>';
+    h += '<div class="hero-main"><h1>' + esc(p.name) + (p.suffix ? ', ' + esc(p.suffix) : '') + '</h1>';
+    if (p.tagline) h += '<p class="tagline">' + esc(p.tagline) + '</p>';
+    h += '<div class="links">' + (p.email ? '<a class="pinline" href="mailto:' + esc(p.email) + '">' + esc(p.email) + '</a>' : '') + list(p.links).map(iconLink).join('') + '</div>' + (p.languages ? '<span class="pinline" style="font-size:9.5pt;color:#444">' + esc(p.languages) + '</span>' : '') + '</div>';
+    if (p.now) h += '<div class="now"><span class="eyebrow">Now</span><strong>' + esc(p.now.role) + '</strong><span>' + esc(p.now.detail) + '</span></div>';
+    h += '</section>';
+
+    // Profile: summary + key competencies
+    if (p.about || list(p.competencies).length) {
+      h += '<section class="about" id="about">';
+      if (p.about) h += '<div class="about-text"><span class="eyebrow">Profile</span><p>' + esc(p.about) + '</p></div>';
+      if (list(p.competencies).length) h += '<div class="about-comp"><span class="eyebrow">Key competencies</span><ul>' + p.competencies.map(function (c) { return '<li>' + esc(c) + '</li>'; }).join('') + '</ul></div>';
+      h += '</section>';
+    }
+
+    // Journey
+    h += '<section id="journey"><div class="sec-head"><h2>Journey</h2><div class="legend">' +
+      ['education', 'work', 'research'].map(function (t) { return '<span style="color:var(--' + (t === 'education' ? 'edu' : t === 'work' ? 'work' : 'res') + ')">' + ICON[t] + '<span style="color:var(--muted)">' + TYPE_LABEL[t] + '</span></span>'; }).join('') +
+      '</div></div>';
+    h += '<div class="timeline-box"><div class="timeline" id="tl" role="group" aria-label="Career timeline"></div></div>';
+    h += '<div class="detail" id="detail" aria-live="polite"></div>';
+    h += '<p class="hint">Select a milestone to read more. On a phone, swipe the timeline sideways.</p>';
+    // print-only journey list
+    h += '<div class="print-only"><h2>Experience &amp; education</h2><div class="jlist">' +
+      j.slice().reverse().map(function (m) { return '<div><strong>' + esc(m.title) + '</strong> — ' + esc(m.org) + ' <span class="mono" style="color:#555">(' + yearsText(m) + ')</span></div>'; }).join('') +
+      '</div></div>';
+    h += '</section>';
+
+    // Tabs
+    h += '</div><div class="band"><div class="wrap" style="padding-top:44px;padding-bottom:56px" id="work">';
+    h += '<div class="tablist" role="tablist" aria-label="CV sections">' +
+      [['research', 'Research'], ['ai', 'AI portfolio'], ['dev', 'Developing'], ['teach', 'Teaching'], ['more', 'Grants & training']].filter(function (t) { return (t[0] !== 'ai' || aiItems.length) && (t[0] !== 'more' || hasMore); }).map(function (t, i) {
+        return '<button class="tab" role="tab" id="tab-' + t[0] + '" aria-controls="panel-' + t[0] + '" aria-selected="' + (i === 0) + '" tabindex="' + (i === 0 ? 0 : -1) + '">' + t[1] + '</button>';
+      }).join('') + '</div>';
+
+    // Research panel
+    var kinds = Object.keys(KIND).filter(function (k) { return pubs.some(function (x) { return x.type === k; }); });
+    h += '<div class="panel" role="tabpanel" id="panel-research" aria-labelledby="tab-research">';
+    h += '<h2 class="print-only">Research output</h2>';
+    h += '<div class="chips" role="group" aria-label="Filter by type"><button class="chip" aria-pressed="true" data-f="all">All<span class="n">' + pubs.length + '</span></button>' +
+      kinds.map(function (k) { return '<button class="chip" aria-pressed="false" data-f="' + k + '">' + KIND[k][1] + '<span class="n">' + pubs.filter(function (x) { return x.type === k; }).length + '</span></button>'; }).join('') + '</div>';
+    h += '<div id="pubs">' + pubs.map(function (x) {
+      var href = x.doi ? 'https://doi.org/' + x.doi : x.url;
+      var link = href ? ' · <a href="' + esc(href) + '">' + (x.doi ? 'doi:' + esc(x.doi) : 'link') + '</a>' : '';
+      return '<div class="pub" data-k="' + esc(x.type) + '"><span class="yr">' + esc(x.year) + '</span><div><span class="t">' + esc(x.title) + '</span>' +
+        '<span class="meta"><span class="kind">' + esc((KIND[x.type] || [x.type])[0]) + '</span> · <i>' + esc(x.venue) + '</i>' + link + '</span></div></div>';
+    }).join('') + '</div>';
+    if (confs.length || groups.length) {
+      h += '<div class="cols" style="margin-top:44px"><div>';
+      if (confs.length) h += '<h3 class="sub">Conferences &amp; presentations</h3>' + confs.map(function (c) {
+        return itemHTML(c.title || c.event, [c.year, CONF_KIND[c.kind] || c.kind, c.title ? c.event : null]);
+      }).join('');
+      h += '</div><div>';
+      if (groups.length) h += '<h3 class="sub">Research groups</h3>' + groups.map(function (g) { return itemHTML(g.name, [g.org, g.period]); }).join('');
+      h += '</div></div>';
+    }
+    h += '</div>';
+
+    // AI portfolio panel
+    if (aiItems.length) {
+      h += '<div class="panel" role="tabpanel" id="panel-ai" aria-labelledby="tab-ai" hidden>';
+      h += '<h2 class="print-only">AI portfolio</h2>';
+      if (ai.intro) h += '<p class="ai-intro">' + esc(ai.intro) + '</p>';
+      h += '<div class="ai-grid">' + aiItems.map(function (x) {
+        var tag = x.url ? 'a' : 'div';
+        return '<' + tag + ' class="ai-card"' + (x.url ? ' href="' + esc(x.url) + '"' : '') + '>' +
+          '<span class="ai-k">' + esc(AI_KIND[x.kind] || x.kind || '') + (x.year ? ' · ' + esc(x.year) : '') + '</span>' +
+          '<span class="ai-t">' + esc(x.title) + (x.url ? ' ↗' : '') + '</span>' +
+          (x.text ? '<span class="ai-d">' + esc(x.text) + '</span>' : '') + '</' + tag + '>';
+      }).join('') + '</div></div>';
+    }
+
+    // Developing panel
+    var sk = dev.skills || {};
+    h += '<div class="panel" role="tabpanel" id="panel-dev" aria-labelledby="tab-dev" hidden>';
+    h += '<h2 class="print-only">Developing</h2>';
+    h += '<div class="cell"><div class="in">In [1]: <b>skills</b>.describe()</div><div class="out"><table><thead><tr><th>category</th><th>count</th><th>values</th></tr></thead><tbody>' +
+      Object.keys(sk).map(function (k) { return '<tr><td>' + esc(k) + '</td><td>' + list(sk[k]).length + '</td><td>' + list(sk[k]).map(esc).join(', ') + '</td></tr>'; }).join('') +
+      '</tbody></table></div></div>';
+    if (list(dev.packages).length) {
+      h += '<h3 class="sub">Python packages</h3>' + (dev.packages_docs ? '<a href="' + esc(dev.packages_docs) + '" style="font-size:14px;font-weight:500">Documentation for all packages →</a>' : '');
+      h += '<div class="grid">' + dev.packages.map(function (k) { return '<a class="card" href="' + esc(k.url) + '"><span class="nm">' + esc(k.name) + '</span><span class="d">' + esc(k.description) + '</span></a>'; }).join('') + '</div>';
+    }
+    if (list(dev.apps).length) {
+      h += '<h3 class="sub">Research web applications</h3>';
+      h += '<div class="grid">' + dev.apps.map(appCard).join('') + '</div>';
+    }
+    if (list(dev.work_apps).length) {
+      h += '<h3 class="sub">Work applications</h3>' + (dev.work_apps_launcher ? '<a href="' + esc(dev.work_apps_launcher) + '" style="font-size:14px;font-weight:500">All work apps in one place →</a>' : '');
+      h += '<div class="grid">' + dev.work_apps.map(appCard).join('') + '</div>';
+    }
+    h += '</div>';
+
+    // Teaching panel
+    h += '<div class="panel" role="tabpanel" id="panel-teach" aria-labelledby="tab-teach" hidden>';
+    h += '<h2 class="print-only">Teaching</h2><div class="cols"><div>';
+    if (list(teach.supervision).length) h += '<h3 class="sub">Master theses supervised</h3>' + teach.supervision.map(function (s) { return '<div class="item"><span class="t">' + esc(s.title) + '</span><span class="m">' + esc(s.detail) + '</span></div>'; }).join('');
+    if (list(teach.courses).length) h += '<h3 class="sub" style="margin-top:28px">Courses</h3>' + teach.courses.map(function (s) { return '<div class="item"><span class="t">' + esc(s.title) + '</span><span class="m">' + esc(s.detail) + '</span></div>'; }).join('');
+    h += '</div><div>';
+    if (list(teach.platforms).length) h += '<h3 class="sub">Interactive teaching platforms</h3>' + teach.platforms.map(function (s) { return '<div class="item"><a href="' + esc(s.url) + '">' + esc(s.name) + ' ↗</a></div>'; }).join('');
+    h += '</div></div></div>';
+
+    // Grants & training panel
+    if (hasMore) {
+      h += '<div class="panel" role="tabpanel" id="panel-more" aria-labelledby="tab-more" hidden>';
+      h += '<h2 class="print-only">Grants, innovation &amp; training</h2><div class="cols"><div>';
+      if (grants.length) h += '<h3 class="sub">Grants</h3>' + grants.map(function (g) { return itemHTML(g.title, [g.year, g.amount]); }).join('');
+      if (innov.length) h += '<h3 class="sub" style="margin-top:28px">Innovation &amp; invention disclosures</h3>' + innov.map(function (x) { return itemHTML(x.title, [x.year, x.detail]); }).join('');
+      h += '</div><div>';
+      if (training.length) h += '<h3 class="sub">Courses &amp; training</h3>' + training.map(function (c) { return itemHTML(c.title, [c.detail]); }).join('');
+      h += '</div></div></div>';
+    }
+
+    h += '</div></div><div class="wrap">';
+    h += '<footer id="contact"><div style="display:flex;flex-direction:column;gap:6px"><span class="big">Get in touch</span>' +
+      (p.email ? '<a href="mailto:' + esc(p.email) + '">' + esc(p.email) + '</a>' : '') +
+      (p.languages ? '<span style="font-size:14px;color:var(--muted)">' + esc(p.languages) + '</span>' : '') + '</div>' +
+      '<div class="links" style="align-items:flex-end">' + list(p.links).map(iconLink).join('') + '</div></footer></div>';
+
+    var app = document.getElementById('app');
+    app.innerHTML = h;
+    document.title = (p.name || 'CV') + ' — CV';
+
+    setupPhoto(p.photo);
+    tlState.regions = list(cv.regions);
+    setupTimeline(j);
+    setupTabs();
+    setupFilters();
+    document.getElementById('pdf').addEventListener('click', function () { window.print(); });
+  }
+
+  /* ── Photo with placeholder fallback ─────────── */
+  function setupPhoto(src) {
+    if (!src) return;
+    var img = new Image();
+    img.alt = 'Portrait photo';
+    img.onload = function () { var box = document.getElementById('photo'); box.innerHTML = ''; box.classList.remove('empty'); box.appendChild(img); };
+    img.src = src;
+  }
+
+  /* ── Timeline: one line, a row per category, labelled icons ──
+     Education sits above the main (work) line, research below it.
+     Time is linear where there is room; crowded stretches get just enough
+     extra space for neighbouring labels not to touch. Each label shows its
+     years, so the axis needs no tick marks. */
+  var LANES = ['education', 'work', 'research'];
+  var TL = { TOP: 22, LABH: 44, R: 22, LAB: 104, GAP: 8 };
+  var TINT = { education: 'var(--edu-t)', work: 'var(--work-t)', research: 'var(--res-t)' };
+  var tlState = { items: [], sel: null, scrolled: false };
+  var measureCtx = null;
+  function textW(s, font) {
+    if (!measureCtx) measureCtx = document.createElement('canvas').getContext('2d');
+    measureCtx.font = font;
+    return measureCtx.measureText(String(s)).width;
+  }
+  function setupTimeline(items) {
+    if (!items.length) return;
+    tlState.items = items;
+    // Start on the most recently begun ongoing role (items are sorted by start)
+    var cur = items.filter(function (m) { return m.end === 'present'; }).pop() || items[items.length - 1];
+    tlState.sel = items.indexOf(cur);
+    drawTimeline();
+    var box = document.getElementById('tl').parentNode, lastW = box.clientWidth;
+    if (window.ResizeObserver) new ResizeObserver(function () { if (box.clientWidth !== lastW) { lastW = box.clientWidth; drawTimeline(); } }).observe(box);
+    else window.addEventListener('resize', drawTimeline);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(drawTimeline);
+  }
+  function drawTimeline() {
+    var tl = document.getElementById('tl'); if (!tl) return;
+    var box = tl.parentNode, items = tlState.items, regions = tlState.regions || [];
+    var lanes = LANES.slice();
+    items.forEach(function (m) { if (lanes.indexOf(m.type) < 0) lanes.push(m.type); });
+    var st = function (m) { return Number(m.start); };
+
+    // Label width of each milestone (wraps to two lines beyond TL.LAB)
+    var w = items.map(function (m) {
+      var t = Math.max(textW(m.short || m.title, '500 12px "IBM Plex Sans"'), textW(yearsText(m), '11px "IBM Plex Mono"'));
+      return Math.max(2 * TL.R + 8, Math.min(TL.LAB, Math.ceil(t) + 2));
+    });
+
+    // Knots: every start/end, plus the ends of the range
+    var ks = [];
+    items.forEach(function (m) { ks.push(st(m)); var e = endOf(m); if (e != null) ks.push(e); });
+    regions.forEach(function (r) { ks.push(Number(r.from)); });
+    ks = ks.filter(function (v) { return isFinite(v); }).sort(function (a, b) { return a - b; })
+      .filter(function (v, i, a) { return i === 0 || v - a[i - 1] > 1e-6; });
+    var ki = function (t) { for (var i = 0; i < ks.length; i++) if (Math.abs(ks[i] - t) < 1e-6) return i; return 0; };
+    var nseg = ks.length - 1, pairs = [];
+
+    // Neighbours in the same row need room for both half-labels
+    lanes.forEach(function (t) {
+      var row = items.map(function (m, i) { return i; }).filter(function (i) { return items[i].type === t; })
+        .sort(function (a, b) { return st(items[a]) - st(items[b]); });
+      for (var q = 1; q < row.length; q++) {
+        var a = row[q - 1], b = row[q], ka = ki(st(items[a])), kb = ki(st(items[b]));
+        if (kb > ka) pairs.push({ a: ka, b: kb, need: (w[a] + w[b]) / 2 + TL.GAP });
+      }
+    });
+    pairs.sort(function (p, q) { return (p.b - p.a) - (q.b - q.a); });
+    // Edges: half of the widest first/last label
+    var first = ks[0], last = ks[nseg];
+    var padL = 12 + Math.max.apply(null, items.map(function (m, i) { return Math.abs(st(m) - first) < 1e-6 ? w[i] / 2 : 0; }).concat([TL.R]));
+    var lastOf = {};
+    items.forEach(function (m, i) { if (lastOf[m.type] == null || st(m) >= st(items[lastOf[m.type]])) lastOf[m.type] = i; });
+    var padR = 12 + Math.max.apply(null, Object.keys(lastOf).map(function (t) { return w[lastOf[t]] / 2; }).concat([TL.R]));
+    var dt = function (s) { return ks[s + 1] - ks[s]; };
+    var span = last - first || 1, avail = box.clientWidth - padL - padR;
+    // Lengths for a given px-per-year: linear, then widened where a pair is too tight
+    var layout = function (alpha) {
+      var len = [];
+      for (var s = 0; s < nseg; s++) len.push(alpha * dt(s));
+      pairs.forEach(function (p) {
+        var cur = 0, s;
+        for (s = p.a; s < p.b; s++) cur += len[s];
+        if (cur < p.need) for (s = p.a; s < p.b; s++) len[s] += (p.need - cur) / (p.b - p.a);
+      });
+      return len;
+    };
+    var total = function (len) { return len.reduce(function (x, y) { return x + y; }, 0); };
+    // Largest px-per-year that still fits the box (if nothing fits, the box scrolls)
+    var lo = 0, hi = Math.max(1, avail / span);
+    for (var it = 0; it < 32; it++) { var mid = (lo + hi) / 2; if (total(layout(mid)) <= avail) lo = mid; else hi = mid; }
+    var len = layout(lo);
+    var cum = [0]; len.forEach(function (l) { cum.push(cum[cum.length - 1] + l); });
+    var width = Math.max(box.clientWidth, Math.ceil(padL + cum[nseg] + padR));
+    var x = function (t) {
+      t = Math.min(Math.max(t, first), last);
+      for (var s = 0; s < nseg; s++) if (t <= ks[s + 1] + 1e-9) return padL + cum[s] + (dt(s) ? (t - ks[s]) / dt(s) * len[s] : 0);
+      return padL + cum[nseg];
+    };
+    // Row centres: the first row's labels sit above its icons, so it can hug
+    // the main line; the other rows carry their labels below.
+    var ys = [], y = TL.TOP + TL.LABH + 5 + TL.R;
+    lanes.forEach(function (t, L) { if (L === 1) y += 2 * TL.R + 26; else if (L > 1) y += 2 * TL.R + 5 + TL.LABH + 12; ys.push(y); });
+    var rowY = function (t) { return ys[lanes.indexOf(t)]; };
+    var height = ys[ys.length - 1] + TL.R + 5 + TL.LABH + 6;
+
+    var h = '';
+    regions.forEach(function (r) { h += '<div class="region" style="left:' + x(Number(r.from)) + 'px">' + esc(r.label) + '</div>'; });
+    lanes.forEach(function (t) { h += '<span class="lane-line' + (t === 'work' ? ' main' : '') + '" style="top:' + rowY(t) + 'px"></span>'; });
+    items.forEach(function (m) {
+      var e = endOf(m); if (e == null || e <= st(m)) return;
+      h += '<span class="span" style="left:' + x(st(m)) + 'px;width:' + Math.max(2, x(e) - x(st(m))) + 'px;top:' + rowY(m.type) + 'px;background:' + (TINT[m.type] || 'var(--line)') + '"></span>';
+    });
+    items.forEach(function (m, i) {
+      var cx = x(st(m)), above = lanes.indexOf(m.type) === 0;
+      var pos = above ? 'bottom:' + (height - rowY(m.type) - TL.R) + 'px' : 'top:' + (rowY(m.type) - TL.R) + 'px';
+      h += '<button type="button" class="ms ' + esc(m.type) + (above ? ' above' : '') + '" data-i="' + i + '" style="left:' + (cx - w[i] / 2) + 'px;' + pos + ';width:' + w[i] + 'px"' +
+        ' aria-pressed="' + (i === tlState.sel) + '" aria-label="' + esc((TYPE_LABEL[m.type] || m.type) + ': ' + m.title + (m.org ? ', ' + m.org : '') + ', ' + yearsText(m)) + '">' +
+        (function () {
+          var dot = '<span class="dot">' + (ICON[m.type] || '') + '</span>';
+          var lbl = '<span class="lt">' + esc(m.short || m.title) + '</span><span class="ly">' + esc(yearsText(m)) + '</span>';
+          return above ? lbl + dot : dot + lbl;
+        })() + '</button>';
+    });
+    tl.style.width = width + 'px';
+    tl.style.height = height + 'px';
+    tl.innerHTML = h;
+
+    // On narrow screens, start the scroller at the selected (current) milestone
+    var selBtn = tl.querySelector('.ms[aria-pressed="true"]');
+    if (!tlState.scrolled && selBtn && box.scrollWidth > box.clientWidth) {
+      box.scrollLeft = selBtn.offsetLeft + selBtn.offsetWidth / 2 - box.clientWidth / 2;
+      tlState.scrolled = true;
+    }
+    tl.querySelectorAll('.ms').forEach(function (b) {
+      b.addEventListener('click', function () {
+        tlState.sel = Number(b.dataset.i);
+        tl.querySelectorAll('.ms').forEach(function (o) { o.setAttribute('aria-pressed', String(o === b)); });
+        showDetail();
+      });
+    });
+    showDetail();
+  }
+  function showDetail() {
+    var m = tlState.items[tlState.sel]; var d = document.getElementById('detail'); if (!m || !d) return;
+    var col = m.type === 'education' ? 'var(--edu)' : m.type === 'work' ? 'var(--work)' : 'var(--res)';
+    d.style.borderTopColor = col;
+    d.innerHTML = '<span class="when" style="color:' + col + '">' + esc(yearsText(m)) + '</span><div class="body"><span class="eyebrow" style="color:' + col + '">' + esc(TYPE_LABEL[m.type] || '') + '</span><span class="ttl">' + esc(m.title) + '</span><span class="org">' + esc(m.org) + '</span>' + (m.text ? '<span>' + esc(m.text) + '</span>' : '') + '</div>';
+  }
+
+  /* ── Tabs (keyboard accessible) ─────────────── */
+  function setupTabs() {
+    var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+    function select(t) {
+      tabs.forEach(function (o) {
+        var on = o === t;
+        o.setAttribute('aria-selected', String(on)); o.tabIndex = on ? 0 : -1;
+        document.getElementById(o.getAttribute('aria-controls')).hidden = !on;
+      });
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener('click', function () { select(t); });
+      t.addEventListener('keydown', function (e) {
+        var n = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+        if (n) { var nx = tabs[(i + n + tabs.length) % tabs.length]; select(nx); nx.focus(); e.preventDefault(); }
+      });
+    });
+  }
+
+  /* ── Publication filters ────────────────────── */
+  function setupFilters() {
+    var chips = document.querySelectorAll('.chip');
+    chips.forEach(function (c) {
+      c.addEventListener('click', function () {
+        chips.forEach(function (o) { o.setAttribute('aria-pressed', String(o === c)); });
+        var f = c.dataset.f;
+        document.querySelectorAll('#pubs .pub').forEach(function (p) { p.style.display = (f === 'all' || p.dataset.k === f) ? '' : 'none'; });
+      });
+    });
+    window.addEventListener('beforeprint', function () { document.querySelectorAll('#pubs .pub').forEach(function (p) { p.style.display = ''; }); });
+  }
+
+  /* ── Load data ──────────────────────────────── */
+  fetch(DATA_FILE, { cache: 'no-cache' })
+    .then(function (r) { if (!r.ok) throw new Error('Could not load ' + DATA_FILE + ' (' + r.status + ')'); return r.text(); })
+    .then(function (txt) { render(jsyaml.load(txt)); })
+    .catch(function (err) {
+      var msg = String(err && err.message || err);
+      var local = location.protocol === 'file:';
+      document.getElementById('app').innerHTML = '<div class="error"><strong>The CV could not be loaded.</strong><br>' + esc(msg) +
+        (local ? '<br><br>You opened the file directly from your computer. Browsers block that — open it through a local server instead (see README).' :
+          '<br><br>If you just edited cv.yaml, check the line mentioned above for a missing space, a tab, or text with a colon that needs "quotes".') + '</div>';
+    });
+})();
+</script>
+</body>
+</html>
